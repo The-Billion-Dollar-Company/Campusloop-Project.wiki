@@ -21,7 +21,7 @@
 |----------------|--------------|
 | **Rent item lisitngs in profile** | Niloy Sarker | 
 | **Post item listings in profile** | Rakib Hossain |
-| **Api connect** | Md. Mehedi Hasan |
+| **API connect** | Md. Mehedi Hasan |
 | **Home featured card add** | Gheshan Molla |
 | **Single item view page** | Masum Ahmed |
 | **Event Page** | Shorafot Hossain
