@@ -6,7 +6,7 @@
 <a href="https://github.com/The-Billion-Dollar-Company/demo-repository/blob/main/SRS.pdf">
   <img 
     src="https://img.shields.io/badge/Take%20a%20Look-Now-8A2BE2?style=for-the-badge&logo=github&labelColor=4B0082" 
-    alt="Take a Look Now"
+    alt="View"
   />
 </a>
 
@@ -26,7 +26,7 @@
 <a href="Implementation">
   <img 
     src="https://img.shields.io/badge/Take%20a%20Look-Now-8A2BE2?style=for-the-badge&logo=github&labelColor=4B0082" 
-    alt="Take a Look Now"
+    alt="View"
   />
 </a>
 
@@ -36,7 +36,7 @@
 <a href="API-Docs">
   <img 
     src="https://img.shields.io/badge/Take%20a%20Look-Now-8A2BE2?style=for-the-badge&logo=github&labelColor=4B0082" 
-    alt="Take a Look Now"
+    alt="View"
   />
 </a>
 
@@ -46,7 +46,7 @@
 <a href="Testing">
   <img 
     src="https://img.shields.io/badge/Take%20a%20Look-Now-8A2BE2?style=for-the-badge&logo=github&labelColor=4B0082" 
-    alt="Take a Look Now"
+    alt="View"
   />
 </a>
 
