@@ -46,11 +46,11 @@ CampusLoop makes campus life easier, more affordable, and more connected.
 ## 🏗 System Overview
 CampusLoop consists of:
 
-- **Frontend:** React  
-- **Backend:** Node.js / Firebase / (your chosen backend)  
+- **Frontend:** React Native
+- **Backend:** Node.js 
 - **Database:** Firestore / MongoDB  
 - **Authentication:** University email login  
-- **Hosting:** (Add your hosting provider)
+- **Hosting:** vercel
 
 ---
 
@@ -77,7 +77,7 @@ Find detailed diagrams here:
 | Rakib Hossain    | 22235103335   | 51      |
 
 </div>
----
+
 
 ## 🔮 Future Improvements
 Planned enhancements:
@@ -86,7 +86,7 @@ Planned enhancements:
 - Rating & review system  
 - Smart item recommendations  
 - Automated conflict resolution  
-- Payment gateway (optional)
+- Payment gateway 
 
 ---
 
