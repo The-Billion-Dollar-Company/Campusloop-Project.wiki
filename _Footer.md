@@ -1,8 +1,8 @@
 ---
 
 <p align="center">
-  <b>CampusLoop — A Campus-Based Renting Platform</b><br>
-  <sub>Connecting students. Reducing costs. Building community.</sub>
+  <b>CampusLoop - A Campus-Based Renting Platform</b><br>
+  <sub>Connecting students, Reducing costs, Building community.</sub>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  Made with ❤️ by Team CampusLoop  
+  Made with Pressure by Team CampusLoop  
 </p>
 
 ---
