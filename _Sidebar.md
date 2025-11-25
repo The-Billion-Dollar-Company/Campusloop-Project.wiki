@@ -51,4 +51,3 @@
 </a>
 
 ---
-[img.shields.io](https://img.shields.io/badge/Take%20a%20Look-Now-8A2BE2?style=for-the-badge&logo=github&labelColor=4B0082)
