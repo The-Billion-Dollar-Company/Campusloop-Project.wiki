@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>CampusLoop - A Campus-Based Renting Platform</b><br>
-  <sub>Connecting students, Reducing costs, Building community.</sub>
+  <sub>Connecting students, reducing costs, building community.</sub>
 </p>
 
 <p align="center">
