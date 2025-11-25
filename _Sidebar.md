@@ -3,7 +3,7 @@
 ---
 
 ### *1. SRS*
-<a href="SRS">
+<a href="[SRS](https://github.com/The-Billion-Dollar-Company/demo-repository/blob/main/SRS.pdf)">
   <img 
     src="https://img.shields.io/badge/Take%20a%20Look-Now-8A2BE2?style=for-the-badge&logo=github&labelColor=4B0082" 
     alt="Take a Look Now"
