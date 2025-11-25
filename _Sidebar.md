@@ -21,9 +21,8 @@
 </a>
 
 --
-
-### *4. API Docs*
-<a href="API-Docs">
+### *3. Frontend Technical Docs*
+<a href="https://github.com/The-Billion-Dollar-Company/demo-repository/blob/main/CampusLoop%20Frontend%20Documentation.pdf">
   <img 
     src="https://img.shields.io/badge/View%20-PDF-8A2BE2?style=for-the-badge&logo=github&labelColor=4B0082" 
     alt="View"
@@ -31,9 +30,8 @@
 </a>
 
 ---
-
-### *3. Frontend Technical Docs*
-<a href="https://github.com/The-Billion-Dollar-Company/demo-repository/blob/main/CampusLoop%20Frontend%20Documentation.pdf">
+### *4. API Docs*
+<a href="API-Docs">
   <img 
     src="https://img.shields.io/badge/View%20-PDF-8A2BE2?style=for-the-badge&logo=github&labelColor=4B0082" 
     alt="View"
