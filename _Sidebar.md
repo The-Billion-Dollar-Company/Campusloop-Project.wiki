@@ -13,7 +13,7 @@
 ---
 
 ### *2. SDS*
-<a href="SDS">
+<a href="https://github.com/The-Billion-Dollar-Company/demo-repository/blob/main/SDS.pdf">
   <img 
     src="https://img.shields.io/badge/View%20-PDF-8A2BE2?style=for-the-badge&logo=github&labelColor=4B0082" 
     alt="Take a Look Now"
