@@ -63,9 +63,9 @@ Find detailed diagrams here:
 
 ---
 
-#### 🤝 Team Members
+# ##### 🤝 Team Members
 
-<div align="center">
+
 
 | Name             | ID           | Intake |
 |------------------|---------------|---------|
@@ -76,7 +76,7 @@ Find detailed diagrams here:
 | Niloy Sarker     | 22235103564   | 51      |
 | Rakib Hossain    | 22235103335   | 51      |
 
-</div>
+
 
 
 ## 🔮 Future Improvements
