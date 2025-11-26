@@ -63,9 +63,7 @@ Find detailed diagrams here:
 
 ---
 
-# ##### 🤝 Team Members
-
-
+# 🤝 Team Members
 
 | Name             | ID           | Intake |
 |------------------|---------------|---------|
